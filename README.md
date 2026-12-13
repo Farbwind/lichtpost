@@ -2,7 +2,7 @@
 
 Deine Bilder an Kund/innen, Familie und Freunde ausliefern, auf deinem eigenen Server. Du lädst die Fotos in eine Galerie hoch und schickst einen Link. Die anderen sehen eine schöne Bildwand, laden einzelne Bilder oder alles als ZIP herunter und können sogar eine Vorauswahl treffen. Kein Konto, keine Werbung, keine Cloud eines Fremdanbieters: Alles läuft in einem einzigen Docker-Container, die Bilder bleiben bei dir.
 
-*English in short: a self-hosted photo delivery tool in the spirit of Picdrop or Scrapbook. Galleries with a justified grid, lightbox with zoom, picking favourites, star ratings for pre-selection, single downloads and one-click ZIP of the originals. One small Docker container, no database. The interface is in German.*
+*English in short: a self-hosted photo delivery tool for photographers. Galleries with a justified grid, lightbox with zoom, picking favourites, star ratings for pre-selection, single downloads and one-click ZIP of the originals. One small Docker container, no database. The interface is in German.*
 
 ![Galerie am Computer](docs/galerie.jpg)
 
