@@ -1,0 +1,9 @@
+node_modules/
+data/
+.env
+.env.server
+.DS_Store
+# nur für den eigenen Server, nicht Teil des öffentlichen Projekts
+deploy.sh
+LIESMICH.md
+.impeccable/

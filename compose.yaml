@@ -1,0 +1,23 @@
+# Lichtpost starten:  docker compose up -d
+# Einstellungen stehen in der Datei .env (Vorlage: .env.example)
+services:
+  lichtpost:
+    image: ghcr.io/farbwind/lichtpost:latest
+    build: .
+    container_name: lichtpost
+    restart: unless-stopped
+    ports:
+      - "${LICHTPOST_PORT:-8096}:3000"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Bitte ADMIN_PASSWORD in der Datei .env setzen}
+      BRAND_NAME: ${BRAND_NAME:-Lichtpost}
+      BRAND_URL: ${BRAND_URL:-}
+      FOOTER_TEXT: ${FOOTER_TEXT:-}
+      ACCENT_COLOR: ${ACCENT_COLOR:-#24406b}
+      BASE_URL: ${BASE_URL:-}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-300}
+    volumes:
+      - lichtpost-daten:/data
+
+volumes:
+  lichtpost-daten:
